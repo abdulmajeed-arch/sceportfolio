@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdulmajeed Ahmed Mohieddeen – Student Council E-Portfolio</title>
+  <meta name="description" content="E-portfolio for Student Council nomination – Abdulmajeed Ahmed Mohieddeen, Grade 10-A." />
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  
+  <style>
+    :root{
+      --blue:#1363DF;
+      --blue-700:#0b4fb1;
+      --sky:#47B5FF;
+      --white:#ffffff;
+      --ink:#0b1220;
+      --muted:#667085;
+      --bg:#F5F8FF;
+      --card:#ffffff;
+      --ring:rgba(19,99,223,0.25);
+      --radius:18px;
+      --shadow:0 8px 24px rgba(19,99,223,.12),0 2px 8px rgba(0,0,0,.04);
+    }
+    html,body{
+      margin:0;
+      padding:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:'Poppins', sans-serif;
+      line-height:1.6;
+    }
+    a{color:var(--blue);text-decoration:none}
+
+    .container{max-width:980px;margin:24px auto;padding:0 20px 40px}
+
+    .hero{background:linear-gradient(180deg,var(--blue) 0%, var(--sky) 100%);
+      color:var(--white);border-radius:24px;padding:28px 24px;
+      box-shadow:var(--shadow);overflow:hidden}
+    .hero-inner{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+    .hero img.photo{width:150px;height:200px;border-radius:16px;object-fit:cover;
+      border:3px solid rgba(255,255,255,.8);box-shadow:0 6px 20px rgba(0,0,0,.2)}
+    .hero h1{font-size:34px;line-height:1.15;margin:10px 0 6px}
+    .hero .tagline{font-size:18px;opacity:.95}
+    .hero .meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .chip{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);
+      padding:6px 10px;border-radius:999px;font-weight:600}
+
+    .grid{display:grid;grid-template-columns:1fr;gap:24px;margin-top:24px}
+    @media (min-width:900px){.grid{grid-template-columns:1fr 1fr;gap:24px}}
+
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 20px;margin-bottom:24px}
+    .card h2{margin:0 0 12px;font-size:24px}
+    .card p{margin:10px 0}
+    .list{margin:10px 0 0;padding:0 0 0 18px}
+
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .button{display:inline-block;border-radius:999px;padding:10px 14px;
+      font-weight:700;border:1px solid var(--blue);background:var(--white);color:var(--blue);
+      transition:.2s ease;text-align:center}
+    .button.primary{background:var(--blue);color:var(--white)}
+    .button i{margin-right:6px}
+    .button:hover{box-shadow:0 4px 16px var(--ring);transform:translateY(-1px)}
+
+    footer{margin-top:30px;color:var(--muted);font-size:14px;text-align:center}
+    .small{font-size:14px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <section class="hero" role="banner">
+      <div class="hero-inner">
+        <img class="photo" alt="Abdulmajeed profile" src="https://nwisportal.com/site/images/1/StudentProfile/9886.jpg" />
+        <div>
+          <h1>Abdulmajeed Ahmed Mohieddeen</h1>
+          <div class="tagline">“Lead with Pride”</div>
+          <div class="meta">
+            <span class="chip">Grade 10-A</span>
+            <span class="chip">Roll No. 9886</span>
+            <span class="chip">Running for Topaz House Captain</span>
+          </div>
+          <div class="cta">
+            <a class="button primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=higoodbye82@gmail.com" target="_blank"><i class="fas fa-envelope"></i>Email Me</a>
+            <a class="button" href="https://wa.me/966502209810"><i class="fab fa-whatsapp"></i>WhatsApp</a>
+            <a class="button" href="#why">Why Vote for Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Main content">
+      <article class="card" id="about">
+        <h2>About Me</h2>
+        <p>
+          Hi, I’m Abdulmajeed. I go to <strong>New World International School in Khobar</strong>. I like football, tech stuff, and airplanes. I like trying new things, figuring stuff out, and working with friends on projects. People say I’m responsible and curious. Yes, I'll pull an all-nighter if necessary.
+        </p>
+      </article>
+
+      <article class="card" id="leadership">
+        <h2>Leadership & Skills</h2>
+        <p><strong>Teamwork:</strong> I like working with others and making sure everyone gets a say.</p>
+        <p><strong>Leadership:</strong> Running for Topaz House Captain, I will help run activities and try to make them fun.</p>
+        <p><strong>Planning:</strong> I try to keep things organized so nothing goes wrong.</p>
+        <p><strong>Design:</strong> I make slides and stuff that are easy to understand.</p>
+      </article>
+
+      <article class="card" id="achievements">
+        <h2>Achievements</h2>
+        <ul class="list">
+          <li>95% overall in Grade 9 (Academic Year 2024/25)</li>
+          <li>Full marks in Physics, Math, and Biology</li>
+          <li>Did Kangaroo Math and Bebras challenges</li>
+          <li>Joined Mawhiba Ithraa Program for inventions in 2020 and computer science in 2024</li>
+          <li>Took 3 Qiyas Mawhiba exams — all over 1540, highest 1626</li>
+          <li>Helped with projects that won competitions</li>
+        </ul>
+      </article>
+
+      <article class="card" id="vision">
+        <h2>What I Want to Do</h2>
+        <p>I want school to be more fun and for everyone to feel included. If I’m elected:</p>
+        <ul class="list">
+          <li>More Topaz House activities</li>
+          <li>Better communication between students and leaders</li>
+          <li>Start clubs and mini-events like tech stuff, sports, and study help</li>
+          <li>Make school events and schedules a bit smoother</li>
+        </ul>
+      </article>
+
+      <article class="card" id="why">
+        <h2>Why Me?</h2>
+        <ul class="list">
+          <li>I work hard and try new ideas</li>
+          <li>I’ve shown I can lead and work with people</li>
+          <li>I want school to be better for everyone</li>
+          <li>I can handle school and leadership at the same time</li>
+          <li>I try to listen to everyone</li>
+        </ul>
+        <div class="cta">
+          <a class="button primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=higoodbye82@gmail.com" target="_blank"><i class="fas fa-envelope"></i>Support Abdulmajeed</a>
+          <a class="button" href="#achievements">See Achievements</a>
+        </div>
+      </article>
+
+      <article class="card" id="contact">
+        <h2>Contact Me</h2>
+        <p><strong>Email:</strong> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=higoodbye82@gmail.com" target="_blank">higoodbye82@gmail.com</a><br/>
+           <strong>WhatsApp:</strong> <a href="https://wa.me/966502209810">+966 50 220 9810</a></p>
+        <p class="small">If you want to share this, you can export as PDF or press <strong>Ctrl/Cmd + P</strong>.</p>
+        <div class="cta">
+          <a class="button" href="javascript:window.print()"><i class="fas fa-file-pdf"></i> Download PDF</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Abdulmajeed Ahmed Mohieddeen · “Lead with Pride” · NWIS
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
